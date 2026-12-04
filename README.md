@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer+in+Progress;Full+Stack+Developer;Generative+AI+Enthusiast;Building+Intelligent+Systems;Aspiring+AI+Research+Engineer" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=#14302f&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer+in+Progress;Full+Stack+Developer;Generative+AI+Enthusiast;Building+Intelligent+Systems;Aspiring+AI+Research+Engineer" alt="Typing SVG"/>
 </p>
 
 <p align="center">
