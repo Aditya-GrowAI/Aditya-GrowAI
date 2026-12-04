@@ -125,7 +125,11 @@
 
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Aditya-GrowAI&hide_border=true&background=0D1117&ring=00C2FF&fire=155EEF&currStreakLabel=00C2FF&sideLabels=00C2FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak"/>
+  <img
+    width="75%"
+    src="https://streak-stats.demolab.com?user=Aditya-GrowAI&hide_border=true&background=0D1117&ring=418F83&fire=14302f&currStreakLabel=418F83&sideLabels=418F83&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"
+    alt="GitHub Streak"
+  />
 </p>
 
 
