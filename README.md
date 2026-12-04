@@ -20,38 +20,38 @@
 ---
 
 <h2 align="center">
-  <samp>ABOUT ME</samp>
+  <font face="Georgia">ABOUT ME</font>
 </h2>
 
 <p align="center">
-  <samp>
+  <font face="Georgia">
     Computer Science undergraduate passionate about Artificial Intelligence,
     Machine Learning, and building intelligent systems.
-  </samp>
+  </font>
 </p>
 
 <p align="center">
-  <samp>
+  <font face="Georgia">
     Exploring the intersection of AI research and software engineering,
     with a focus on turning complex ideas into practical solutions.
-  </samp>
+  </font>
 </p>
 
 <p align="center">
-  <samp>
+  <font face="Georgia">
     Currently exploring Deep Learning, LLMs, RAG, AI Agents, and MLOps.
-  </samp>
+  </font>
 </p>
 
 <p align="center">
-  <samp>
+  <font face="Georgia">
     Beyond coding, I enjoy leading technical initiatives, collaborating
     with developer communities, and continuously learning.
-  </samp>
+  </font>
 </p>
 
 <p align="center">
-  <samp>BUILD. EXPLORE. ITERATE.</samp>
+  <i>BUILD. EXPLORE. ITERATE.</i>
 </p>
 
 ---
