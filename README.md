@@ -169,9 +169,6 @@ Diabetes Prediction | Glucose Prediction | Heart Rate Prediction
   <img width="75%" src="https://streak-stats.demolab.com?user=Aditya-GrowAI&hide_border=true&background=0D1117&ring=00C2FF&fire=155EEF&currStreakLabel=00C2FF&sideLabels=00C2FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-GrowAI&bg_color=0D1117&color=00C2FF&line=155EEF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
-</p>
 
 ---
 
