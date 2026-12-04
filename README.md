@@ -1,134 +1,113 @@
-&#x20;\<div align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
-&#x20;   \<img src="art/header-light.png" alt="Aditya Sairam Sakamuri Banner" width="100%">
-&#x20; \</picture>
-\</div>
 
-\<h1 align="center">
-&#x20; Hey there, I'm \<span style="color:#A0A0A0;">Aditya\</span>
-\</h1>
+# Aditya Sairam Sakamuri 👋
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=25&duration=3500&pause=1000&color=C9D1D9&center=true&vCenter=true&width=750&lines=AI%2FML+Engineer;Aspiring+AI+Research+Engineer;Full+Stack+Developer;Competitive+Programmer;Building+AI-Powered+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=400\&size=25\&duration=3500\&pause=1000\&color=C9D1D9\&center=true\&vCenter=true\&width=750\&lines=AI%2FML+Engineer;Aspiring+AI+Research+Engineer;Full+Stack+Developer;Competitive+Programmer;Building+AI-Powered+Products)"/> \</p>
+### AI/ML Engineer | Full-Stack Developer | Aspiring AI Research Engineer
 
-\<p align="center">   \<img src="[https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge&logo=github&label=Followers&color=808080](https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge\&logo=github\&label=Followers\&color=808080)" />   \<img src="[https://img.shields.io/github/stars/Aditya-GrowAI?style=for-the-badge&logo=github&label=Stars&color=808080](https://img.shields.io/github/stars/Aditya-GrowAI?style=for-the-badge\&logo=github\&label=Stars\&color=808080)" />   \<img src="[https://komarev.com/ghpvc/?username=Aditya-GrowAI&style=for-the-badge&color=808080](https://komarev.com/ghpvc/?username=Aditya-GrowAI\&style=for-the-badge\&color=808080)"/> \</p>
+I'm a Computer Science undergraduate passionate about building intelligent systems and AI-powered products that solve real-world problems. My interests include Machine Learning, Deep Learning, Generative AI, LLMs, and scalable software engineering.
 
-\<h2 align="center">👨‍💻 About Me\</h2>
+- 🔭 Building AI-powered applications and full-stack products.
+- 🧠 Exploring Deep Learning, LLMs, RAG, AI Agents, and MLOps.
+- 💻 Working with Python, Java, C++, React, and FastAPI.
+- 🏆 Participated in multiple hackathons, building healthcare and civic-tech solutions.
+- 🌐 Organizer at Google Developer Groups on Campus – CMRIT.
+- 🎯 Aspiring to become an AI Research Engineer.
 
-\<table align="center">
-\<tr>
-\<td width="65%" valign="top">
+---
 
-- Computer Science Engineering student passionate about AI and software development.
-- Aspiring AI Research Engineer focused on building intelligent systems.
-- Exploring Deep Learning, Generative AI, LLMs and Agentic AI.
-- Building AI-powered applications and full-stack products.
-- GDG on Campus CMRIT Organizer | Former AIML Lead.
-- Interested in research, mathematics, problem-solving and real-world innovation.
-- Goal: Build technology that makes a meaningful difference.
+### 🛠️ Tech Stack & Skills
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+**Languages:**  
+Python | Java | C++ | JavaScript
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Aditya-GrowAI&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=C9D1D9&icon_color=8B949E](https://github-readme-stats.vercel.app/api?username=Aditya-GrowAI\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C9D1D9\&text_color=C9D1D9\&icon_color=8B949E)" width="100%" alt="GitHub Stats"/>
+**AI / Machine Learning:**  
+TensorFlow | PyTorch | Scikit-learn | NumPy | Pandas | Machine Learning | Deep Learning | NLP | Generative AI | LLMs | RAG | AI Agents
 
-\</td>
-\</tr>
-\</table>
+**Web Development:**  
+React.js | HTML | CSS | FastAPI | REST APIs
 
-\<h2 align="center">💻 Tech Stack\</h2>
+**Databases:**  
+PostgreSQL | Supabase | SQL
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css,react,nodejs,fastapi,tensorflow,pytorch,sklearn,postgres,mysql,supabase,docker,git,github,linux,vscode&perline=10](https://skillicons.dev/icons?i=python,java,cpp,js,html,css,react,nodejs,fastapi,tensorflow,pytorch,sklearn,postgres,mysql,supabase,docker,git,github,linux,vscode\&perline=10)"/>
-\</p>
+**Tools & Platforms:**  
+Git | GitHub | Docker | Jupyter Notebook | VS Code
 
-\<h2 align="center">🚀 Featured Projects\</h2>
+---
 
-\<table align="center">
-\<tr>
-\<td width="50%" valign="top">
+### 🚀 Featured Projects
 
-**MediGuard AI**
+**1. MediGuard – AI-Powered Hospital Management System**
+- Role-based hospital management platform for patients, doctors, staff, and administrators.
+- AI-powered patient assistance and medical insights.
+- Hospital resource forecasting using Prophet.
+- Appointment management and hospital resource tracking.
 
-AI-powered hospital management platform featuring role-based dashboards, appointment management, QR-based bed operations and hospital resource forecasting.
+**2. CivicVoice – AI-Powered Civic Issue Reporting**
+- AI-based classification of potholes, garbage, water leaks, and streetlight issues.
+- Automated civic issue reporting with Google Maps integration.
+- Built to improve communication between citizens and municipal authorities.
 
-**CivicVoice**
+**3. Predictive Healthcare ML Projects**
+- Diabetes prediction using Machine Learning.
+- Glucose level prediction.
+- Heart rate prediction.
 
-AI-powered civic issue reporting platform that classifies potholes, garbage, water leaks and streetlight issues from images.
+---
 
-\</td>
-\<td width="50%" valign="top">
+### 🏆 Hackathons & Achievements
 
-**CyberNetra**
+- Neural 2.0 – MediGuard V3
+- HackForge – MediGuard V2 (Rank 5)
+- Tech Sprint – CivicVoice (Rank 5)
+- Glitch – MediGuard V1 (Rank 4)
+- Smart India Hackathon – Cynernetra
 
-AI-driven cybersecurity project exploring threat intelligence, predictive network defense and a Generative AI copilot.
+---
 
-**SmartStore AI**
+### 🎓 Certifications & Learning
 
-Smart retail incident management system with store-specific operational teams, incident workflows and AI-assisted operations.
+**DeepLearning.AI – TensorFlow Developer Professional Specialization**
 
-\</td> \</tr> \</table>
+Coursework completed:
+- Introduction to TensorFlow
+- Natural Language Processing in TensorFlow
+- Sequences, Time Series and Prediction
 
-\<h2 align="center">🏆 Hackathons & Achievements\</h2>
+Currently expanding my knowledge in Deep Learning, LLM architectures, AI Agents, MLOps, and research-oriented AI development.
 
-\<p align="center">
+---
 
-| Hackathon             | Project      | Achievement |
-| :-------------------- | :----------- | :---------: |
-| Glitch                | MediGuard V1 |    Rank 4   |
-| HackForge             | MediGuard V2 |    Rank 5   |
-| Tech Sprint           | CivicVoice   |    Rank 5   |
-| Neural 2.0            | MediGuard V3 | Participant |
-| Smart India Hackathon | CyberNetra   | Participant |
+### 🤝 Leadership & Community
 
-\</p>
+**Organizer – Google Developer Groups on Campus, CMRIT**
 
-\<h2 align="center">📜 Certifications & Learning\</h2>
+Previously served as AIML Lead and Project Management Lead.
 
-- DeepLearning.AI TensorFlow Developer Specialization coursework.
-- Natural Language Processing in TensorFlow.
-- Sequences, Time Series and Prediction.
-- Exploring PyTorch, LLM Engineering, MLOps and AI deployment.
+- Organized technical workshops and hackathons.
+- Conducted AI-focused learning sessions.
+- Contributed to developer community initiatives and student engagement.
 
-\<h2 align="center">🌐 Leadership & Community\</h2>
+---
 
-\<p align="center">
-&#x20; \<strong>Google Developer Groups on Campus — CMRIT\</strong>
-\</p>
+### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; Organizer | Former AIML Lead
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aditya-GrowAI&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-GrowAI&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-- Organized technical events, workshops and hackathons.
-- Conducted AI-focused sessions and community activities.
-- Contributed to student learning and collaborative project development.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aditya-GrowAI&theme=tokyonight&hide_border=true" />
+</p>
 
-\<h2 align="center">📈 GitHub Analytics\</h2>
+---
 
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=Aditya-GrowAI&hide_border=true&background=0D1117&ring=C9D1D9&fire=8B949E&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA](https://streak-stats.demolab.com?user=Aditya-GrowAI\&hide_border=true\&background=0D1117\&ring=C9D1D9\&fire=8B949E\&currStreakLabel=C9D1D9\&sideLabels=C9D1D9\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=AAAAAA)"/> \</p>
+### 📫 Connect With Me
 
-\<p align="center"> \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Aditya-GrowAI&bg_color=0D1117&color=C9D1D9&line=8B949E&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Aditya-GrowAI\&bg_color=0D1117\&color=C9D1D9\&line=8B949E\&point=FFFFFF\&area=true\&hide_border=true)"/> \</p>
+- **GitHub:** [Aditya-GrowAI](https://github.com/Aditya-GrowAI)
+- **LinkedIn:** [Aditya Sairam Sakamuri](YOUR_LINKEDIN_URL)
 
-\<h2 align="center">🐍 Contribution Graph\</h2>
+---
 
-\<p align="center"> \<img src="[https://github.com/Aditya-GrowAI/Aditya-GrowAI/blob/output/github-contribution-grid-snake.svg](https://github.com/Aditya-GrowAI/Aditya-GrowAI/blob/output/github-contribution-grid-snake.svg)" alt="Contribution Snake"/> \</p>
-
-\<h2 align="center">🌐 Let's Connect\</h2>
-
-\<p align="center">
-\<a href="[https://github.com/Aditya-GrowAI](https://github.com/Aditya-GrowAI)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://gdg.community.dev/gdg-on-campus-cmr-institute-of-technology-hyderabad-india/](https://gdg.community.dev/gdg-on-campus-cmr-institute-of-technology-hyderabad-india/)">
-\<img src="[https://img.shields.io/badge/GDG_on_Campus-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/GDG_on_Campus-4285F4?style=for-the-badge\&logo=google\&logoColor=white)"/>
-\</a>
-\</p>
-
-\<p align="center">
-&#x20; Always learning. Always building. Always exploring.
-\</p>
-
-\<p align="center">
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:444444,50:888888,100\:BBBBBB&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:444444,50:888888,100\:BBBBBB\&height=130\&section=footer)"/>
-\</p>
+<p align="center">
+  <i>"Build things that matter. Learn things that last."</i> 🚀
+</p>
