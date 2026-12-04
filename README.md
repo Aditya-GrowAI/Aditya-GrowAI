@@ -7,17 +7,10 @@
   Hey there, I'm <span style="color:#00C2FF;">Aditya</span>
 </h1>
 
-<table align="center" border="0">
-  <tr>
-    <td align="center">
-      <img
-        src="./images/audiowide.svg"
-        alt="Typing SVG"
-        width="750"
-      />
-    </td>
-  </tr>
-</table>
+<h1 align="center">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./images/audiowide.svg" alt="Typing SVG"/>
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge&logo=github&label=Followers&color=155EEF"/>
