@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Audiowide&weight=500&size=23&duration=3000&pause=1000&color=317572&vCenter=true&width=750&lines=Perpetually+Under+Construction;Neural+Network+Nomad;Powered+by+Curiosity%2C+Driven+by+AI" alt="Typing SVG"/>
+  <img src="https://js-readme-typing-svg.vercel.app/svg?lines=Perpetually+Under+Construction;Neural+Network+Nomad;Powered+by+Curiosity%2C+Driven+by+AI&fontFamily=Audiowide&fontSize=23&fontWeight=500&color=317572&width=750&height=50&repeat=true" />
 </p>
 
 <p align="center">
