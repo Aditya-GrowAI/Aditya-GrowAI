@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">
-  Hey there, I'm <span style="color:#14302f;">Aditya</span>
+  Hey there, I'm <span style="color:#00C2FF;">Aditya</span>
 </h1>
 
 <p align="center">
@@ -12,12 +12,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge&logo=github&label=Followers&color=#14302f"/>
-  <img src="https://img.shields.io/github/stars/Aditya-GrowAI?style=for-the-badge&logo=github&label=Stars&color=#14302f"/>
-  <img src="https://komarev.com/ghpvc/?username=Aditya-GrowAI&style=for-the-badge&color=#14302f"/>
+  <img src="https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge&logo=github&label=Followers&color=00C2FF"/>
+  <img src="https://img.shields.io/github/stars/Aditya-GrowAI?style=for-the-badge&logo=github&label=Stars&color=00C2FF"/>
+  <img src="https://komarev.com/ghpvc/?username=Aditya-GrowAI&style=for-the-badge&color=00C2FF"/>
 </p>
 
 ---
+
 
 <h2 align="center">
   <font face="Playpen Sans">ABOUT ME</font>
