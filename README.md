@@ -7,9 +7,9 @@
   Hey there, I'm <span style="color:#00C2FF;">Aditya</span>
 </h1>
 
-<p align="center">
+<h1 align="center">
   <img src="/images/audiowide.svg" alt="Typing SVG"/>
-</p>
+</h1>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Aditya-GrowAI?style=for-the-badge&logo=github&label=Followers&color=155EEF"/>
