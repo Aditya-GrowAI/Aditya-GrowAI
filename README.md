@@ -89,65 +89,7 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,githubactions&theme=dark"/>
 </p>
 
----
 
-<h2 align="center">Featured Projects</h2>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">MediGuard</h3>
-<p align="center">
-  AI-Powered Hospital Management System
-</p>
-- Role-based hospital management.
-- AI-powered patient assistance.
-- Hospital resource forecasting using Prophet.
-- Appointment and resource management.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%2FML-155EEF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">CivicVoice</h3>
-<p align="center">
-  AI-Powered Civic Issue Reporting
-</p>
-- AI classification of civic issues.
-- Pothole, garbage, water leak and streetlight detection.
-- Automated civic reporting.
-- Google Maps location integration.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-</p>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-<h3>Predictive Healthcare ML Projects</h3>
-
-Diabetes Prediction | Glucose Prediction | Heart Rate Prediction
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
----
 
 <h2 align="center">Hackathons & Achievements</h2>
 
