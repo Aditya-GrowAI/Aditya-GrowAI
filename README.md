@@ -19,26 +19,40 @@
 
 ---
 
-<h2 align="center">About Me</h2>
+<h2 align="center">
+  <samp>ABOUT ME</samp>
+</h2>
 
-<table align="center">
-<tr>
-<td width="65%" valign="top">
+<p align="center">
+  <samp>
+    Computer Science undergraduate passionate about Artificial Intelligence,
+    Machine Learning, and building intelligent systems.
+  </samp>
+</p>
 
-- Computer Science undergraduate passionate about AI and software engineering.
-- Building AI-powered applications and full-stack products.
-- Exploring Deep Learning, LLMs, RAG, AI Agents, and MLOps.
-- Interested in AI research, intelligent systems, and real-world applications.
-- Organizer at Google Developer Groups on Campus – CMRIT.
-- Previously served as AIML Lead and Project Management Lead.
-- Long-term goal: Become an AI Research Engineer and contribute to impactful AI systems.
+<p align="center">
+  <samp>
+    Exploring the intersection of AI research and software engineering,
+    with a focus on turning complex ideas into practical solutions.
+  </samp>
+</p>
 
-</td>
-<td width="35%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aditya-GrowAI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=155EEF" width="100%" alt="GitHub stats"/>
-</td>
-</tr>
-</table>
+<p align="center">
+  <samp>
+    Currently exploring Deep Learning, LLMs, RAG, AI Agents, and MLOps.
+  </samp>
+</p>
+
+<p align="center">
+  <samp>
+    Beyond coding, I enjoy leading technical initiatives, collaborating
+    with developer communities, and continuously learning.
+  </samp>
+</p>
+
+<p align="center">
+  <samp>BUILD. EXPLORE. ITERATE.</samp>
+</p>
 
 ---
 
