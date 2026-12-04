@@ -20,39 +20,41 @@
 ---
 
 <h2 align="center">
-  <font face="Georgia">ABOUT ME</font>
+  <font face="Playpen Sans">ABOUT ME</font>
 </h2>
 
 <p align="center">
-  <font face="Georgia">
+  <font face="Playpen Sans">
     Computer Science undergraduate passionate about Artificial Intelligence,
     Machine Learning, and building intelligent systems.
   </font>
 </p>
 
 <p align="center">
-  <font face="Georgia">
+  <font face="Playpen Sans">
     Exploring the intersection of AI research and software engineering,
     with a focus on turning complex ideas into practical solutions.
   </font>
 </p>
 
 <p align="center">
-  <font face="Georgia">
-    Currently exploring Deep Learning, LLMs, RAG, AI Agents, and MLOps.
+  <font face="Playpen Sans">
+    Currently exploring Deep Learning, Large Language Models, Retrieval-Augmented
+    Generation, AI Agents, and MLOps.
   </font>
 </p>
 
 <p align="center">
-  <font face="Georgia">
+  <font face="Playpen Sans">
     Beyond coding, I enjoy leading technical initiatives, collaborating
     with developer communities, and continuously learning.
   </font>
 </p>
 
 <p align="center">
-  <i>BUILD. EXPLORE. ITERATE.</i>
+  <i><font face="Playpen Sans">BUILD. EXPLORE. ITERATE.</font></i>
 </p>
+
 
 ---
 
