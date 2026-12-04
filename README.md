@@ -155,5 +155,9 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:155EEF,100:00C2FF&height=140&section=footer" width="100%"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14302f,100:418F83&height=140&section=footer"
+    width="100%"
+    alt="Footer"
+  />
 </p>
