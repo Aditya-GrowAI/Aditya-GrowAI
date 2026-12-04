@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://js-readme-typing-svg.vercel.app/svg?lines=Perpetually+Under+Construction;Neural+Network+Nomad;Powered+by+Curiosity%2C+Driven+by+AI&fontFamily=Audiowide&fontSize=23&fontWeight=500&color=317572&width=750&height=50&repeat=true" />
+  <img src="/images/audiowide.svg" alt="Typing SVG"/>
 </p>
 
 <p align="center">
