@@ -164,10 +164,6 @@ Diabetes Prediction | Glucose Prediction | Heart Rate Prediction
 
 <h2 align="center">GitHub Analytics</h2>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Aditya-GrowAI&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=155EEF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-GrowAI&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C2FF&text_color=FFFFFF" alt="Top Languages"/>
-</p>
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=Aditya-GrowAI&hide_border=true&background=0D1117&ring=00C2FF&fire=155EEF&currStreakLabel=00C2FF&sideLabels=00C2FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak"/>
