@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:155EEF,100:00C2FF&height=220&section=header&text=Aditya%20Sairam%20Sakamuri&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17" width="100%"/>
+  <img src="/images/Banner.png" width="100%"/>
 </p>
 
 <h1 align="center">
