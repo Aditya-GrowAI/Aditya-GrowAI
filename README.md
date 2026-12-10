@@ -107,7 +107,7 @@
 
 ---
 
-<h2 align="center">Certifications & Learning</h2>
+<h2 align="center">Certifications </h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DeepLearning.AI-TensorFlow_Developer_Specialization-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
