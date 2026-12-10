@@ -48,7 +48,7 @@
 <p align="center">
   <font face="Playpen Sans">
     Beyond coding, I enjoy leading technical initiatives, collaborating
-    with developer communities, and continuously learning.
+    with developer communities, and competitive learning.
   </font>
 </p>
 
