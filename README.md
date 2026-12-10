@@ -155,7 +155,7 @@
 </p>
 
 <p align="center">
-  <i>Building intelligent systems. Engineering meaningful solutions.</i>
+  <i>Building intelligent systems. Engineering solutions.</i>
 </p>
 
 <p align="center">
